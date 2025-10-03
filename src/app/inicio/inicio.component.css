@@ -1,0 +1,12 @@
+/* Esto va en inicio.component.css */
+.imagen-pequena {
+    /* 1. NECESARIO: Hace que la imagen se comporte como un bloque completo */
+    display: block; 
+    
+    /* 2. BAJARLA: Agrega espacio por encima (margin-top) */
+    margin-top: 50px; 
+    
+    /* 3. CENTRARLA: Establece margen automático a la izquierda y derecha */
+    margin-left: auto;
+    margin-right: auto;
+}
